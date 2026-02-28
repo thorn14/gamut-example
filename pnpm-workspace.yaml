@@ -1,0 +1,4 @@
+packages:
+  - '.'
+  - '../gamut-all/packages/core'
+  - '../gamut-all/packages/react'
